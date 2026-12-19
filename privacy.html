@@ -17,6 +17,18 @@
   hr { border: 0; border-top: 1px solid #2a3040; margin: 3rem 0; }
   a { color: #9db4ff; }
 </style>
+<script src="https://browser.sentry-cdn.com/11.28.0/bundle.tracing.min.js" crossorigin="anonymous"></script>
+<script>
+  if (window.Sentry) {
+    Sentry.init({
+      dsn: "https://30d949ed4945d985f719bf5b9d9643f1@o4512617199697920.ingest.de.sentry.io/4512630862250064",
+      environment: "production",
+      release: "atelier-cadrans-legal@2026-12-20",
+      tracesSampleRate: 0.1,
+      ignoreErrors: ["ResizeObserver loop limit exceeded", "Non-Error promise rejection captured"],
+    });
+  }
+</script>
 </head>
 <body>
 <main>
